@@ -1,0 +1,9 @@
+/data/
+/outputs/
+/figures/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.cache/
+.venv/
